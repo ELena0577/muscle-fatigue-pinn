@@ -1,0 +1,27 @@
+========================================================================
+Late Fusion Baseline v6 [official_v6]
+========================================================================
+DATA_SOURCE=[private local dataset omitted]
+SAMPLES=579
+FEATURES=12
+SUBJECTS=8
+GLOBAL_MAE=0.165058
+GLOBAL_R2=0.527309
+GLOBAL_SPEARMAN=0.734454
+
+Branch A:
+  ['emg_rms_norm', 'emg_mnf', 'emg_mdf_mid']
+Branch B:
+  ['tension_rms_norm', 'res_peak_valley_norm', 'dwell_frac_mid', 'torque_slope_mid']
+Branch C:
+  ['nme_norm', 'nme_norm_slope_w3', 'delta_s_phase', 'nme_mid_norm', 'res_activation_flex_diff_base_norm']
+
+Phase MAE:
+  Early: n=195 MAE=0.108384
+  Mid: n=174 MAE=0.159734
+  Late: n=210 MAE=0.222095
+
+Vs XGBoost v6 baseline:
+  delta_MAE=+0.016570
+  delta_R2=-0.068874
+  delta_SPEARMAN=-0.036011

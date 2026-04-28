@@ -1,0 +1,27 @@
+========================================================================
+Stage-1 Baseline: XGBoost LOSO Regression on v6 features
+========================================================================
+DATA_SOURCE=[private local dataset omitted]
+SAMPLES=579
+FEATURES=40
+SUBJECTS=8
+GLOBAL_MAE=0.148488
+GLOBAL_R2=0.596183
+GLOBAL_SPEARMAN=0.770465
+
+Top Mean Importances:
+01. emg_rms_norm: 0.154916
+02. nme_norm_slope_w3: 0.111417
+03. emg_mav_norm: 0.107425
+04. nme_norm: 0.080403
+05. emg_mnf: 0.058964
+06. emg_mdf: 0.051695
+07. emg_zcr_hz: 0.041663
+08. delta_s_phase: 0.026970
+09. emg_rms: 0.024527
+10. mean_power_norm: 0.023852
+11. res_activation_flex_diff_base_norm: 0.017685
+12. emg_mav: 0.017594
+13. torque_slope_mid: 0.017343
+14. tension_rms_norm: 0.017134
+15. res_peak_valley_norm: 0.015445

@@ -1,0 +1,24 @@
+# Private data and generated datasets
+*.pkl
+*.npz
+*.npy
+
+# Prediction details and local snapshots
+*_loso_predictions.csv
+*_fold_metrics*.csv
+*snapshot*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local temporary files
+*.tmp
+*.log

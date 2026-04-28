@@ -1,0 +1,39 @@
+========================================================================
+PINN Baseline v2m P132 [meanabs | p132_mean_point3_obsratio_asym_point2_supportgen_dyn_actcouple_lite_p3rel]
+========================================================================
+DATA_SOURCE=[private local dataset omitted]
+POINT2_SOURCE=[private local dataset omitted]
+SAMPLES=579
+INPUT_FEATURES=12
+SUPPORT_REPS=2
+SUBJECTS=8
+POINT3_OBS=point3_efficiency_obs_raw
+GLOBAL_MAE=0.153528
+GLOBAL_R2=0.579486
+GLOBAL_SPEARMAN=0.767419
+HIGH_FATIGUE_MAE_P>=0.80=0.219258
+
+Vs Late Fusion v6 baseline:
+  delta_MAE=-0.011530
+  delta_R2=+0.052177
+  delta_SPEARMAN=+0.032965
+
+Vs P1 mean best:
+  delta_MAE=-0.002861
+  delta_R2=+0.017065
+  delta_SPEARMAN=+0.004238
+
+Vs P12 best:
+  delta_MAE=-0.001936
+  delta_R2=+0.009836
+  delta_SPEARMAN=+0.003932
+
+Vs P13 best:
+  delta_MAE=-0.000354
+  delta_R2=+0.009063
+  delta_SPEARMAN=+0.001774
+
+Vs P123 relgate:
+  delta_MAE=-0.001898
+  delta_R2=+0.015343
+  delta_SPEARMAN=+0.007221

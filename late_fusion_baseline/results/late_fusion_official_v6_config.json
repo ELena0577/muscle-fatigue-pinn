@@ -1,0 +1,24 @@
+{
+  "data_source": "[private local dataset omitted]",
+  "branch_a": [
+    "emg_rms_norm",
+    "emg_mnf",
+    "emg_mdf_mid"
+  ],
+  "branch_b": [
+    "tension_rms_norm",
+    "res_peak_valley_norm",
+    "dwell_frac_mid",
+    "torque_slope_mid"
+  ],
+  "branch_c": [
+    "nme_norm",
+    "nme_norm_slope_w3",
+    "delta_s_phase",
+    "nme_mid_norm",
+    "res_activation_flex_diff_base_norm"
+  ],
+  "n_runs": 3,
+  "outer_split": "leave-one-subject-out on subj_key",
+  "inner_validation": "hold out one training subject for early stopping"
+}

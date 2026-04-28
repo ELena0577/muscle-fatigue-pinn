@@ -1,0 +1,8 @@
+matplotlib
+numpy
+pandas
+PyWavelets
+scikit-learn
+scipy
+torch
+xgboost
