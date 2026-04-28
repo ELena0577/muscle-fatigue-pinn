@@ -36,7 +36,7 @@
 
 ### `pinn_model/`
 
-- 作用：正式 PINN 主线
+- 作用：最终采用的最优 132 正式版
 - 先看：
   - `pinn_baseline_v2m_p132_mean_point3_point2.py`
   - `dependencies/pinn_baseline_v2i_point2_raw_thickness.py`
@@ -48,10 +48,11 @@
 - `v6`：基础正式耦合特征版本
 - `v6f`：point1 正式增强版
 - `v6i`：point2 正式增强版
-- `p132`：P1 + P3 + P2 的正式 PINN 主线组合
+- `p132`：P1 + P3 + P2 的最终采用正式主线组合
 
 ## 公开版原则
 
 - 保留正式主线，不堆积全部历史试验
 - 保留聚合结果，不公开逐样本预测
 - 保留方法说明，不公开私有数据入口
+- 明确区分“最终采用的 132 正式版”和“项目中的其他探索性实验变体”
