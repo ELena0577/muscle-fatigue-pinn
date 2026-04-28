@@ -26,6 +26,7 @@
 - 先看：
   - `baseline_regression_v6.py`
   - `results/baseline_summary_v6.txt`
+  - `emg_only_v6/README.md`
 
 ### `late_fusion_baseline/`
 

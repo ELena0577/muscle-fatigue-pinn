@@ -12,6 +12,7 @@
 ### baseline
 
 - `baseline_xgboost/baseline_regression_v6.py`
+- `baseline_xgboost/emg_only_v6/baseline_emg_only_v6.py`
 - `late_fusion_baseline/late_fusion_baseline_v6.py`
 - 对应的聚合结果、配置记录和可视化结果图
 

@@ -48,6 +48,10 @@
 
 ### 1. 基线模型结果
 
+- EMG-only baseline
+  - `MAE = 0.200060`
+  - `R2 = 0.320588`
+  - `Spearman = 0.583627`
 - XGBoost full-feature baseline
   - `MAE = 0.148488`
   - `R2 = 0.596183`
@@ -68,6 +72,7 @@
 ### 3. 结果解读
 
 - 上述 P132 结果对应的是本项目最终采用的正式版本。
+- EMG-only baseline 明显弱于多模态 baseline 和最终 132 版，这说明仅靠 A 分支 EMG 特征不足以支撑当前任务的最佳性能。
 - 在当前这批小样本、强手工特征设置下，full-feature XGBoost baseline 的全局指标略高于纯 P132 主线，这说明纯机理主线已经接近强 baseline，但尚未在全局指标上全面超过它。
 - 纯 P132 主线相较于 late-fusion baseline 仍有明确提升，因此它在机理建模上是有效的，只是不能被误写成“已经全面优于 strongest baseline”。
 - 项目中的其他结构或 hybrid 变体属于探索性实验，不作为最终定版替代当前最优 132 版。

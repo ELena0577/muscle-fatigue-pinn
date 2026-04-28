@@ -1,0 +1,26 @@
+========================================================================
+EMG-only Baseline: XGBoost LOSO Regression on official A-branch v6
+========================================================================
+DATA_SOURCE=[private local dataset omitted]
+SAMPLES=579
+FEATURES=3
+SUBJECTS=8
+EMG_FEATURES=['emg_rms_norm', 'emg_mnf', 'emg_mdf_mid']
+GLOBAL_MAE=0.200060
+GLOBAL_R2=0.320588
+GLOBAL_SPEARMAN=0.583627
+
+Top Mean Importances:
+01. emg_rms_norm: 0.469179
+02. emg_mnf: 0.352025
+03. emg_mdf_mid: 0.178796
+
+Vs full-feature XGBoost baseline:
+  delta_MAE=+0.051572
+  delta_R2=-0.275595
+  delta_SPEARMAN=-0.186838
+
+Vs late-fusion official v6:
+  delta_MAE=+0.035002
+  delta_R2=-0.206721
+  delta_SPEARMAN=-0.150827
